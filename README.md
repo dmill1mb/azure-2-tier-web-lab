@@ -14,6 +14,12 @@ You do not need any Azure experience to follow this. Each step says what it does
 - **Control traffic with firewall rules:** write network security group rules that allow only the web subnet to reach the database subnet.
 - **Take it down and prove it:** delete the resource group and confirm nothing is left.
 
+## LOOM VIDEO 
+
+
+https://github.com/user-attachments/assets/5ca50fb8-6372-4842-ad1c-0fcf1498b138
+
+
 ## Words you will see
 
 | Word | What it means here |
